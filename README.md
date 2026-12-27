@@ -1,10 +1,10 @@
 <div align="center">
 
 # 💻 Algoritma dan Pemrograman
-### Kumpulan program latihan dan mini-aplikasi dengan bahasa C 
+### Kumpulan program latihan dan mini-aplikasi dengan bahasa C
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/Bahasa-C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Dev-C++](https://img.shields.io/badge/Editor-Dev--C++-F97316?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Terus_Bertambah-22c55e?style=for-the-badge)
 
 </div>
@@ -12,7 +12,7 @@
 ---
 
 ## 📖 Tentang
-Repositori ini berisi program-program yang kukerjakan selama belajar **Algoritma dan Pemrograman** di Politeknik Negeri Semarang, mulai dari latihan dasar (percabangan, perulangan, fungsi, array) sampai mini-aplikasi seperti sistem delivery makanan, mesin ATM, dan penghitung nilai raport.
+Repositori ini berisi program-program yang kukerjakan selama belajar **Algoritma dan Pemrograman** di Politeknik Negeri Semarang. Semua ditulis dalam **bahasa C** menggunakan **Dev-C++**, mulai dari latihan dasar (percabangan, perulangan, fungsi, array) sampai mini-aplikasi seperti sistem delivery makanan, mesin ATM, dan penghitung nilai raport.
 
 ## 📚 Materi yang Dipelajari
 - ✅ Input/output dan format tampilan
@@ -33,7 +33,7 @@ Repositori ini berisi program-program yang kukerjakan selama belajar **Algoritma
 | Pangkat | [`ikigajaldewepangkat.c`](./ikigajaldewepangkat.c), [`programbilanganpangkat.c`](./programbilanganpangkat.c) | Menghitung bilangan berpangkat |
 | Bilangan prima | [`program bilangan prima.c`](./program%20bilangan%20prima.c) | Mengecek atau menampilkan bilangan prima |
 | Bilangan Fibonacci | [`program bilangan fabonaci.c`](./program%20bilangan%20fabonaci.c) | Menampilkan deret Fibonacci |
-| Matematika | [`matematika.cpp`](./matematika.cpp) | Perhitungan matematika dengan C++ |
+| Matematika | [`matematika.cpp`](./matematika.cpp) | Perhitungan matematika |
 | Nilai minimum dan maksimum | [`minmax.xpp.cpp`](./minmax.xpp.cpp) | Mencari nilai terkecil dan terbesar |
 
 ## 🔤 Array, String & Format Output
@@ -41,7 +41,7 @@ Repositori ini berisi program-program yang kukerjakan selama belajar **Algoritma
 |---|---|---|
 | Array 2D dan string | [`iniarray2ddanstring.c`](./iniarray2ddanstring.c) | Pengolahan array dua dimensi dan string |
 | Manipulasi karakter | [`manipulasikarakter.cpp`](./manipulasikarakter.cpp) | Pengolahan karakter dan teks |
-| Format output | [`iomaniph.cpp`](./iomaniph.cpp) | Pengaturan tampilan dengan `iomanip` |
+| Format output | [`iomaniph.cpp`](./iomaniph.cpp) | Pengaturan tampilan keluaran |
 | Fungsi | [`program menggunakan fungsi.c`](./program%20menggunakan%20fungsi.c) | Memecah program menjadi fungsi |
 
 ## 🛒 Mini Aplikasi
@@ -57,26 +57,22 @@ Repositori ini berisi program-program yang kukerjakan selama belajar **Algoritma
 | Login | [`loginn.c`](./loginn.c), [`login.cpp`](./login.cpp) | Verifikasi pengguna |
 | Kuis sederhana | [`quizsederhana.c`](./quizsederhana.c) | Kuis dengan penilaian skor |
 
+> 📝 Sebagian file berekstensi `.cpp` (misalnya `login.cpp`, `matematika.cpp`) disimpan dari Dev-C++ dan dikompilasi oleh compiler bawaannya.
+
 ## 🚀 Cara Menjalankan
-Pasang compiler (di Windows: **MinGW** atau **Code::Blocks**), lalu:
 
+**Dengan Dev-C++ (cara yang kupakai)**
+1. Buka Dev-C++, lalu **File → Open** dan pilih file `.c` yang diinginkan.
+2. Tekan **F11** (Compile & Run), atau menu **Execute → Compile & Run**.
+3. Program berjalan di jendela konsol.
+
+**Dengan compiler lain (GCC)**
 ```bash
-# Program C
-gcc nama_file.c -o program
+gcc "nama file.c" -o program
 ./program          # Windows: program.exe
-
-# Program C++
-g++ nama_file.cpp -o program
-./program
 ```
 
-Contoh:
-```bash
-gcc "program mesin atm.c" -o atm
-./atm
-```
-
-> Program yang membaca file (`pesanan.txt`, dll.) harus dijalankan dari folder yang sama dengan file tersebut.
+> Program yang membaca file (`pesanan.txt`, `password.txt`, dan lainnya) harus dijalankan dari folder yang sama dengan file tersebut.
 
 ## 🗂️ Struktur Repo
 Semua file saat ini berada di satu folder. Berkas `.txt` dipakai sebagai data oleh program file handling dan login.
